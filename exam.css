@@ -1,0 +1,543 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+                            /* navigatio bar */
+main {
+    height: 150px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    position: sticky;
+
+}
+
+nav {
+    height: 150px;
+    width: 100%;
+    background-color: rgb(255, 251, 251);
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.t1 {
+    height: 20px;
+    width: 50%;
+    background-color: lightgray;
+}
+
+.lang {
+    height: 20px;
+    width: 50%;
+    display: flex;
+    background-color: lightgray;
+    justify-content: right;
+}
+
+.lang select {
+
+    border: none;
+
+
+}
+
+.logo {
+    height: 50px;
+    width: 20%;
+    /* background-color: aquamarine; */
+    font-size: 40px;
+}
+
+.search {
+    height: 50px;
+    width: 30%;
+    /* background-color: cadetblue; */
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+input {
+
+    width: 100%;
+    max-width: 300px;
+    font-size: 16px;
+    padding: 5px;
+}
+
+.location {
+    height: 50px;
+    width: 40%;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+.location button {
+    height: 30px;
+    width: 100px;
+    border-radius: 10px;
+    border: none;
+    background-color: #33bb5b;
+}
+
+.location button:hover {
+    background-color: rgb(243, 145, 16);
+    height: 35px;
+    width: 110;
+    font-size: 20px;
+
+}
+
+.icon {
+    height: 50px;
+    width: 10%;
+    /* background-color: azure; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 30px;
+}
+
+.btn1 {
+    height: 50px;
+    width: 10%;
+    /* background-color: azure; */
+    display: flex;
+    align-items: center;
+}
+
+.btn1 button {
+    padding: 1px;
+    /* height: 30px; */
+    width: 150px;
+    background-color: #33bb5b;
+    color: black;
+    font-size: 17px;
+    margin-left: 5px;
+    border: none;
+    border-radius: 20px;
+}
+
+.btn1 button:hover {
+    background-color: rgb(243, 145, 16);
+}
+
+.menu {
+    height: 50px;
+    width: 90%;
+    /* background-color: rgb(231, 143, 143); */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.menu select {
+    border: none;
+}
+
+                                /* navigation over */
+
+                                /* hero start */
+
+.hero {
+    height: 700px;
+    width: 100%;
+    display: flex;
+}
+
+.pic {
+    height: 700PX;
+    width: 100%;
+    background-color: #33bb5b;
+    background-image: url(https://img.freepik.com/premium-photo/fresh-fruits-vegetables-top-view_1000265-46.jpg);
+    background-size: 100% 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero .pic .t3 p {
+    width: max-content;
+    background-color: yellow;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 20px;
+}
+
+.pic .t3 h1 {
+    color: aliceblue;
+    font-size: 70px;
+}
+
+.hero .pic .t3 button {
+    height: 30px;
+    width: 100px;
+    padding: 5px;
+    background-color: navy;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-left: 200px;
+}
+                          /* main2 section start */
+.main2 {
+    height: 500px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: aliceblue;
+}
+
+.main2 .s1 {
+    height: 30px;
+    width: 100%;
+    background-color: aliceblue;
+    font-size: 20px;
+}
+
+.main2 .cs {
+    height: 200px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: aliceblue;
+}
+
+.cs .box1 {
+    height: 200px;
+    width: 200px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    border: solid black 1px;
+    background-color: aliceblue;
+}
+
+.cs .box1 p {
+    width: 100%;
+}
+
+.cs .box1 img {
+    gap: 20px;
+    height: 150px;
+    width: 180px;
+}
+
+.cs .box1 p {
+    margin-left: 70px;
+}
+
+.frem {
+    margin-top: 20px;
+    height: 200px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: aliceblue;
+
+}
+
+.f1 {
+    height: 200px;
+    width: 40%;
+    background-color: rgb(239, 227, 227);
+    display: flex;
+    border-radius: 20px;
+
+}
+
+.f1 .t10 {
+
+    height: 200px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.f1 .t10 h1 {
+    height: 40px;
+    width: 100%;
+}
+
+.f1 .t10 p {
+    height: 15px;
+    width: 100%;
+}
+
+.f1 .t10 button {
+    background-color: black;
+    color: white;
+    height: 30px;
+    width: max-content;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif0;
+    border-radius: 10px;
+}
+
+.f1 .photo1 {
+    height: 200px;
+    width: 50%;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url(de087cb3-09bc-4e3d-9f63-7c010f883f2b-removebg-preview.png)
+}
+
+.f2 {
+
+    height: 200px;
+    width: 40%;
+    background-color: rgb(239, 227, 227);
+    display: flex;
+    border-radius: 20px;
+
+}
+
+
+.f2 .t20 {
+
+    height: 200px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.f2 .t20 h1 {
+    height: 80px;
+    width: 100%;
+}
+
+.f2 .t20 p {
+    height: 20px;
+    width: 100%;
+}
+
+.f2 .t20 button {
+    background-color: black;
+    color: white;
+    height: 30px;
+    width: max-content;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif0;
+    border-radius: 10px;
+}
+
+.f2 .photo2 {
+    height: 200px;
+    width: 50%;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url(https://o.remove.bg/uploads/0e10320c-2aac-41cf-a81b-335d40a3b091/Bakery-Items-PNG-Free-Download.png);
+}
+                      /* main2 section END */
+.main3 {
+    height: 700px;
+    width: 100%;
+    background-color: aliceblue;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 10px;
+
+}
+                    /* .card section */
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+    transition: 0.3s;
+    height: 300px;
+    width: 250px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: red;
+    color: white;
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 5px;
+}
+
+.discount {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: green;
+    color: white;
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 5px;
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.category {
+    font-size: 12px;
+    color: #777;
+}
+
+.title {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.rating {
+    color: orange;
+    font-size: 14px;
+}
+
+.price {
+    margin-top: 5px;
+    font-size: 15px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 13px;
+    margin-left: 5px;
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.add-btn {
+    background: green;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background: darkgreen;
+}
+
+
+
+/* ===== FEATURES SECTION ===== */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  background: #fff;
+}
+
+.feature-box {
+  text-align: center;
+}
+
+.feature-box i {
+  font-size: 30px;
+  color: green;
+  margin-bottom: 10px;
+}
+
+.feature-title {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.feature-text {
+  font-size: 14px;
+  color: #666;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #eee;
+  padding: 40px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 30px;
+}
+
+.footer h4 {
+  margin-bottom: 10px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #555;
+  cursor: pointer;
+}
+
+.footer ul li:hover {
+  color: green;
+}
+
+/* bottom section */
+.footer-bottom {
+  margin-top: 30px;
+  border-top: 1px solid #ccc;
+  padding-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.payments img {
+  height: 25px;
+  margin-right: 10px;
+}
+
+.apps img {
+  height: 40px;
+  margin-left: 10px;
+}
+
+.social i {
+  margin-left: 10px;
+  cursor: pointer;
+  color: #555;
+}
+
+.social i:hover {
+  color: green;
+}
+
+.copy {
+  font-size: 13px;
+  color: #666;
+  margin-top: 10px;
+}
